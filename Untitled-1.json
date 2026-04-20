@@ -1,0 +1,13 @@
+{
+  "name": "nexo_11",
+  "version": "1.0.0",
+  "description": "Projeto Nexo 11",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node index.js",
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
